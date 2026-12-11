@@ -11,7 +11,7 @@ dependencies {
     implementation(project(":xml-fluss-runtime"))
     implementation(project(":xml-fluss-codegen-core"))
     implementation("com.google.devtools.ksp:symbol-processing-api:2.3.7")
-    implementation("com.squareup:kotlinpoet:2.3.0")
+    implementation("com.squareup:kotlinpoet:2.4.0")
     implementation("com.squareup:kotlinpoet-ksp:2.3.0")
 
     testImplementation("dev.zacsweers.kctfork:ksp:0.12.1")
